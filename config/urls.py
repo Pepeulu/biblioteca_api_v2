@@ -24,6 +24,5 @@ from django.conf import settings
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api-auth/', include('rest_framework.urls')),
-    path('autor/', include('autor.urls')),
     path('livros/', include('livros.urls'))
 ]+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

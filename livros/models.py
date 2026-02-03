@@ -7,7 +7,6 @@ class Livros(models.Model):
     foto_livro = models.ImageField(null= True)
     Ano_de_publicacao = models.DateField(null=False) 
     ISBN = models.TextField(null=False)
-    autor = models.ForeignKey("autor.Autor", on_delete=models.CASCADE, related_name='autor_livros')
     livro_arquivo = models.FileField(upload_to="pdfs/", null=True)
 
 
